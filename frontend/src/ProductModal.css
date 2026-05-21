@@ -1,0 +1,204 @@
+/*Modal Overlay for Product Editing*/
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(35, 59, 84, 0.5);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.modal-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 520px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(35, 59, 84, 0.15);
+    animation: modalSlideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/*Modal Slide Up Animation*/
+@keyframes modalSlideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-header {
+    background: #233B54;
+    padding: 22px 25px;
+    color: #FAEFED;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modal-header h3 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    letter-spacing: 0.3px;
+}
+
+/*Button to Close Modal*/
+.btn-close-modal {
+    background: transparent;
+    border: none;
+    color: #FAEFED;
+    font-size: 24px;
+    cursor: pointer;
+    opacity: 0.8;
+    transition: opacity 0.2s;
+    line-height: 1;
+}
+
+.btn-close-modal:hover {
+    opacity: 1;
+}
+
+.modal-body {
+    padding: 25px 30px;
+}
+
+.modal-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.modal-form-group label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #233B54;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+}
+
+/*Input and Textarea Styles for Modal Forms*/
+.modal-form-group input,
+.modal-form-group textarea {
+    padding: 11px 14px;
+    border: 1px solid rgba(81, 115, 153, 0.3);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #233B54;
+    background-color: #fafafa;
+    transition: all 0.2s ease;
+}
+
+.modal-form-group input:focus,
+.modal-form-group textarea:focus {
+    outline: none;
+    border-color: #233B54;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(35, 59, 84, 0.05);
+}
+
+.modal-row {
+    display: flex;
+    gap: 15px;
+}
+
+/*Modal Actions Styles to Save or Cancel Changes*/
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(81, 115, 153, 0.1);
+}
+
+/*Cancel Button Styles for Modal*/
+.btn-modal-cancel {
+    padding: 11px 20px;
+    background: transparent;
+    border: 1px solid #517399;
+    color: #517399;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-modal-cancel:hover {
+    background: #FAEFED;
+}
+
+/*Save Button Styles for Modal*/
+.btn-modal-save {
+    padding: 11px 24px;
+    background: #233B54;
+    color: #FAEFED;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn-modal-save:hover:not(:disabled) {
+    background: #517399;
+}
+
+.btn-modal-save:disabled {
+    background: #EAEAEA;
+    color: #A0A0A0;
+    cursor: not-allowed;
+}
+
+/*Error Box Styles for Modal*/
+.modal-error-box {
+    background: #FAEFED;
+    border-left: 4px solid #F28B66;
+    padding: 14px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.modal-error-box ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #233B54;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/*Responsive Styles for Modal*/
+@media (max-width: 576px) {
+    .modal-container {
+        width: 92%;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+
+    .modal-body {
+        padding: 15px 20px;
+    }
+
+    .modal-row {
+        flex-direction: column;
+        gap: 0; 
+    }
+
+    .modal-actions {
+        flex-direction: column-reverse;
+        gap: 10px;
+    }
+
+    .btn-modal-save, .btn-modal-cancel {
+        width: 100%;
+        padding: 12px;
+    }
+}

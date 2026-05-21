@@ -1,0 +1,110 @@
+/*Card Wrapper*/
+.product-card {
+    background: #ffffff;
+    border: 1px solid rgba(35, 59, 84, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(35, 59, 84, 0.03);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(35, 59, 84, 0.08);
+}
+
+/*Image of the product*/
+.product-card-image-wrapper {
+    width: 100%;
+    height: 180px;
+    background-color: #FAEFED;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    border-bottom: 1px solid rgba(81, 115, 153, 0.08);
+}
+
+.product-card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*Content of the card*/
+.product-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.product-card-title {
+    margin: 0 0 8px 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #233B54;
+    font-weight: 600;
+}
+
+.product-card-description {
+    margin: 0 0 15px 0;
+    font-size: 13px;
+    color: #517399;
+    line-height: 1.4;
+    display: -webkit-box;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    opacity: 0.85;
+}
+
+/*Price*/
+.product-card-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    margin-bottom: 15px;
+}
+
+.product-card-price {
+    font-size: 20px;
+    font-weight: 700;
+    color: #233B54;
+}
+
+.product-card-stock {
+    font-size: 12px;
+    background: rgba(81, 115, 153, 0.1);
+    color: #233B54;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/*Button to Edit*/
+.btn-edit-card {
+    width: 100%;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #517399;
+    color: #517399;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.btn-edit-card:hover {
+    background: #517399;
+    color: #FAEFED;
+}

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #fafafa;
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
+    color: #233B54;
+}
+
+.app-container {
+    width: 100%;
+}
+
+.app-header-section {
+    padding: 40px 20px 20px 20px;
+    text-align: center;
+}
+
+.main-title {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 44px;
+    font-weight: 700;
+    color: #233B54;
+    margin: 0 0 5px 0;
+    letter-spacing: -0.5px;
+}
+
+.main-subtitle {
+    font-size: 14px;
+    color: #517399;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
